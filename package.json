@@ -1,0 +1,31 @@
+{
+  "name": "wangxdmm-dark-2026",
+  "displayName": "Dark 2026 by wangxdmm",
+  "description": "VS Code 2026 Dark theme, maintained by wangxdmm with the original colors preserved.",
+  "version": "0.0.1",
+  "publisher": "wangxdmm",
+  "author": "wangxdmm",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.150.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "scripts": {
+    "package": "vsce package --allow-missing-repository"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "Dark 2026 wangxdmm",
+        "label": "Dark 2026 wangxdmm",
+        "uiTheme": "vs-dark",
+        "path": "./themes/2026-dark.json"
+      }
+    ]
+  },
+  "devDependencies": {
+    "@vscode/vsce": "4.1.1"
+  }
+}
