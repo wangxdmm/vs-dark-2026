@@ -1,8 +1,8 @@
 {
   "name": "wangxdmm-dark-2026",
   "displayName": "Dark 2026 by wangxdmm",
-  "description": "VS Code 2026 Dark theme with original colors and a Kanagawa syntax highlighting variant, maintained by wangxdmm.",
-  "version": "0.0.3",
+  "description": "VS Code 2026 Dark theme with original colors, Kanagawa syntax highlighting, and a Soft Dark variant, maintained by wangxdmm.",
+  "version": "0.0.4",
   "publisher": "wangxdmm",
   "author": "wangxdmm",
   "license": "MIT",
@@ -28,6 +28,12 @@
         "label": "Dark 2026 Kanagawa wangxdmm",
         "uiTheme": "vs-dark",
         "path": "./themes/2026-dark-kanagawa.json"
+      },
+      {
+        "id": "Dark 2026 Kanagawa Soft wangxdmm",
+        "label": "Dark 2026 Kanagawa Soft wangxdmm",
+        "uiTheme": "vs-dark",
+        "path": "./themes/2026-dark-kanagawa-soft.json"
       }
     ]
   },
