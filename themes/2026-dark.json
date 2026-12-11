@@ -324,7 +324,7 @@
 				"constant.character"
 			],
 			"settings": {
-				"foreground": "#56D4C6"
+				"foreground": "#E3C478"
 			}
 		},
 		{
@@ -382,7 +382,7 @@
 		{
 			"scope": "keyword",
 			"settings": {
-				"foreground": "#56D4C6"
+				"foreground": "#E3C478"
 			}
 		},
 		{
@@ -391,7 +391,7 @@
 				"storage.type"
 			],
 			"settings": {
-				"foreground": "#56D4C6"
+				"foreground": "#E3C478"
 			}
 		},
 		{
@@ -608,7 +608,7 @@
 				"punctuation.section.embedded"
 			],
 			"settings": {
-				"foreground": "#56D4C6"
+				"foreground": "#E3C478"
 			}
 		},
 		{
