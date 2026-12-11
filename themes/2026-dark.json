@@ -213,7 +213,7 @@
 		"editorGroupHeader.tabsBackground": "#191A1B",
 		"editorGroupHeader.connectedTabsBackground": "#202122",
 		"tab.activeBorder": "#121314",
-		"editorGroupHeader.tabsBorder": "#2A2B2C",
+		"editorGroupHeader.tabsBorder": "#242526",
 		"breadcrumb.foreground": "#8C8C8C",
 		"breadcrumb.background": "#121314",
 		"breadcrumb.focusForeground": "#bfbfbf",
@@ -288,10 +288,10 @@
 		"agents.background": "#121314",
 		"agentsPanel.background": "#191A1B",
 		"agentsPanel.foreground": "#bfbfbf",
-		"agentsPanel.border": "#2A2B2C",
+		"agentsPanel.border": "#242526",
 		"surface.background": "#191A1B",
 		"surface.foreground": "#bfbfbf",
-		"surface.border": "#2A2B2C",
+		"surface.border": "#242526",
 		"agentsGradient.tintColor": "#297AA0",
 		"agentsChatInput.background": "#202122",
 		"agentsChatInput.foreground": "#bfbfbf",
@@ -324,7 +324,7 @@
 				"constant.character"
 			],
 			"settings": {
-				"foreground": "#83C9C4"
+				"foreground": "#56D4C6"
 			}
 		},
 		{
@@ -347,7 +347,7 @@
 				"meta.definition.variable"
 			],
 			"settings": {
-				"foreground": "#A7C7D9"
+				"foreground": "#ffa657"
 			}
 		},
 		{
@@ -380,12 +380,9 @@
 			}
 		},
 		{
-			"scope": [
-				"keyword",
-				"keyword.control"
-			],
+			"scope": "keyword",
 			"settings": {
-				"foreground": "#83C9C4"
+				"foreground": "#56D4C6"
 			}
 		},
 		{
@@ -394,7 +391,7 @@
 				"storage.type"
 			],
 			"settings": {
-				"foreground": "#83C9C4"
+				"foreground": "#56D4C6"
 			}
 		},
 		{
@@ -431,7 +428,7 @@
 		{
 			"scope": "variable",
 			"settings": {
-				"foreground": "#A7C7D9"
+				"foreground": "#ffa657"
 			}
 		},
 		{
@@ -541,7 +538,7 @@
 		{
 			"scope": "punctuation.definition.list.begin.markdown",
 			"settings": {
-				"foreground": "#A7C7D9"
+				"foreground": "#ffa657"
 			}
 		},
 		{
@@ -611,7 +608,7 @@
 				"punctuation.section.embedded"
 			],
 			"settings": {
-				"foreground": "#83C9C4"
+				"foreground": "#56D4C6"
 			}
 		},
 		{
@@ -630,7 +627,7 @@
 				"punctuation.definition.changed"
 			],
 			"settings": {
-				"foreground": "#A7C7D9"
+				"foreground": "#ffa657"
 			}
 		},
 		{
