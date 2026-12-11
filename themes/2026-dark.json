@@ -324,7 +324,7 @@
 				"constant.character"
 			],
 			"settings": {
-				"foreground": "#E3C478"
+				"foreground": "#D9A0C8"
 			}
 		},
 		{
@@ -347,7 +347,7 @@
 				"meta.definition.variable"
 			],
 			"settings": {
-				"foreground": "#ffa657"
+				"foreground": "#D6B48C"
 			}
 		},
 		{
@@ -382,7 +382,7 @@
 		{
 			"scope": "keyword",
 			"settings": {
-				"foreground": "#E3C478"
+				"foreground": "#D9A0C8"
 			}
 		},
 		{
@@ -391,7 +391,7 @@
 				"storage.type"
 			],
 			"settings": {
-				"foreground": "#E3C478"
+				"foreground": "#D9A0C8"
 			}
 		},
 		{
@@ -428,7 +428,7 @@
 		{
 			"scope": "variable",
 			"settings": {
-				"foreground": "#ffa657"
+				"foreground": "#D6B48C"
 			}
 		},
 		{
@@ -538,7 +538,7 @@
 		{
 			"scope": "punctuation.definition.list.begin.markdown",
 			"settings": {
-				"foreground": "#ffa657"
+				"foreground": "#D6B48C"
 			}
 		},
 		{
@@ -608,7 +608,7 @@
 				"punctuation.section.embedded"
 			],
 			"settings": {
-				"foreground": "#E3C478"
+				"foreground": "#D9A0C8"
 			}
 		},
 		{
