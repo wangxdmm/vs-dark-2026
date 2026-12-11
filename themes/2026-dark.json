@@ -1,6 +1,6 @@
 {
 	"$schema": "vscode://schemas/color-theme",
-	"name": "Dark 2026 wangxdmm",
+	"name": "2026 Dark",
 	"include": "./dark_modern.json",
 	"type": "dark",
 	"colors": {
@@ -324,7 +324,7 @@
 				"constant.character"
 			],
 			"settings": {
-				"foreground": "#D9A0C8"
+				"foreground": "#ff7b72"
 			}
 		},
 		{
@@ -347,7 +347,7 @@
 				"meta.definition.variable"
 			],
 			"settings": {
-				"foreground": "#D6B48C"
+				"foreground": "#ffa657"
 			}
 		},
 		{
@@ -382,7 +382,7 @@
 		{
 			"scope": "keyword",
 			"settings": {
-				"foreground": "#D9A0C8"
+				"foreground": "#ff7b72"
 			}
 		},
 		{
@@ -391,7 +391,7 @@
 				"storage.type"
 			],
 			"settings": {
-				"foreground": "#D9A0C8"
+				"foreground": "#ff7b72"
 			}
 		},
 		{
@@ -428,7 +428,7 @@
 		{
 			"scope": "variable",
 			"settings": {
-				"foreground": "#D6B48C"
+				"foreground": "#ffa657"
 			}
 		},
 		{
@@ -538,7 +538,7 @@
 		{
 			"scope": "punctuation.definition.list.begin.markdown",
 			"settings": {
-				"foreground": "#D6B48C"
+				"foreground": "#ffa657"
 			}
 		},
 		{
@@ -608,7 +608,7 @@
 				"punctuation.section.embedded"
 			],
 			"settings": {
-				"foreground": "#D9A0C8"
+				"foreground": "#ff7b72"
 			}
 		},
 		{
