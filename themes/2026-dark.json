@@ -12,7 +12,7 @@
 		"focusBorder": "#3994BCB3",
 		"textBlockQuote.background": "#242526",
 		"textBlockQuote.border": "#2A2B2C",
-		"textCodeBlock.background": "#242527",
+		"textCodeBlock.background": "#242526",
 		"textLink.foreground": "#48A0C7",
 		"textLink.activeForeground": "#53A5CA",
 		"textPreformat.background": "#262626",
@@ -347,7 +347,7 @@
 				"meta.definition.variable"
 			],
 			"settings": {
-				"foreground": "#D6B48C"
+				"foreground": "#A7C7D9"
 			}
 		},
 		{
@@ -431,7 +431,7 @@
 		{
 			"scope": "variable",
 			"settings": {
-				"foreground": "#D6B48C"
+				"foreground": "#A7C7D9"
 			}
 		},
 		{
@@ -541,7 +541,7 @@
 		{
 			"scope": "punctuation.definition.list.begin.markdown",
 			"settings": {
-				"foreground": "#D6B48C"
+				"foreground": "#A7C7D9"
 			}
 		},
 		{
@@ -630,7 +630,7 @@
 				"punctuation.definition.changed"
 			],
 			"settings": {
-				"foreground": "#D6B48C"
+				"foreground": "#A7C7D9"
 			}
 		},
 		{
