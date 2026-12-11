@@ -1,19 +1,24 @@
 # Dark 2026 by wangxdmm
 
-由 **wangxdmm** 维护的 VS Code 深色主题，基于 Microsoft 的 **2026 Dark**，保留原版界面配色、语法高亮和语义高亮。
+由 **wangxdmm** 维护的 VS Code 深色主题，基于 Microsoft 的 **2026 Dark**，提供两个可切换的版本：
+
+- **Dark 2026 wangxdmm**：保留原版界面配色、语法高亮和语义高亮。
+- **Dark 2026 Kanagawa wangxdmm**：保留 2026 Dark 的界面，采用 Kanagawa 的代码文字、语法高亮、语义高亮、括号层级及活动括号引导线配色，并保留上游粗体、斜体等样式。
+
+Kanagawa 版本保留 2026 Dark 的背景、侧栏、标签页、选区、搜索、终端、诊断提示和 Git 状态配色。两个版本均启用语义高亮；具体语义信息由对应的语言扩展提供，用户自定义配色设置仍可覆盖主题。
 
 ## 安装与使用
 
 需要 VS Code 1.150.0 或更高版本。
 
 1. 打开扩展面板，点击右上角菜单，选择 **Install from VSIX...**。
-2. 选择 `wangxdmm-dark-2026-0.0.1.vsix`。
-3. 执行 **Preferences: Color Theme**，选择 **Dark 2026 wangxdmm**。
+2. 选择 `wangxdmm-dark-2026-0.0.3.vsix`。
+3. 执行 **Preferences: Color Theme**，选择 **Dark 2026 Kanagawa wangxdmm** 或 **Dark 2026 wangxdmm**。
 
 也可以在扩展目录执行：
 
 ```sh
-code --install-extension wangxdmm-dark-2026-0.0.1.vsix
+code --install-extension wangxdmm-dark-2026-0.0.3.vsix
 ```
 
 ## 本地打包
@@ -25,14 +30,18 @@ pnpm install --frozen-lockfile
 pnpm run package
 ```
 
-生成的安装包为 `wangxdmm-dark-2026-0.0.1.vsix`。
+生成的安装包为 `wangxdmm-dark-2026-0.0.3.vsix`。
 
 ## 来源与定制
 
 上游：https://github.com/microsoft/vscode/blob/main/extensions/theme-defaults/themes/2026-dark.json
 
-主题保留完整继承链：Dark 2026 wangxdmm → Dark Modern → Dark+ → Dark (Visual Studio)。所有主题文件随扩展一起提供，无运行时依赖。
+原版主题保留完整继承链：Dark 2026 wangxdmm → Dark Modern → Dark+ → Dark (Visual Studio)。所有主题文件随扩展一起提供，无运行时依赖。
 
-定制时修改 `themes/2026-dark.json` 中的颜色或高亮规则。主题通过相对路径继承同目录下的基础主题，定制时请保留这些引用。
+原版主题定义位于仓库内的 themes/2026-dark.json，通过相对路径继承同目录下的基础主题，定制时请保留这些引用。
 
-原始主题版权归 Microsoft Corporation 所有，沿用 MIT 许可，详见 LICENSE。个人扩展由 wangxdmm 维护。
+Kanagawa 版本定义位于仓库内的 themes/2026-dark-kanagawa.json。该文件保存合并后的 2026 Dark 界面颜色及 Kanagawa 高亮规则，不继承旧主题的语法或语义规则；后续更新原版界面时，需要同步更新此版本的界面颜色。
+
+Kanagawa 配色来源：https://github.com/barklan/kanagawa.vscode ，固定于提交 `ad86cc9940e45be9181309bb410a746c00b3a38b`。完整保留上游语法和语义规则，包括 JSON 分层颜色及 Markdown 样式。
+
+2026 Dark 原始主题版权归 Microsoft Corporation 所有，沿用 MIT 许可，详见 LICENSE。Kanagawa 移植代码的版权声明为 Copyright (c) 2022 Gleb Buzin，MIT 许可全文见 LICENSE.kanagawa；该主题源自 rebelot 的 Kanagawa.nvim，最初的 VS Code 移植由 conner-calhoun 完成。个人扩展由 wangxdmm 维护。
