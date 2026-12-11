@@ -369,7 +369,16 @@
         "string constant.other.placeholder"
       ],
       "settings": {
-        "foreground": "#DCD7BA"
+        "foreground": "#E6E1C8"
+      }
+    },
+    {
+      "name": "Parameters",
+      "scope": [
+        "variable.parameter"
+      ],
+      "settings": {
+        "foreground": "#B7C9DD"
       }
     },
     {
@@ -529,7 +538,7 @@
         "meta.block variable.other"
       ],
       "settings": {
-        "foreground": "#DCD7BA"
+        "foreground": "#E6E1C8"
       }
     },
     {
@@ -538,7 +547,7 @@
         "support.other.variable"
       ],
       "settings": {
-        "foreground": "#DCD7BA"
+        "foreground": "#E6E1C8"
       }
     },
     {
@@ -638,7 +647,7 @@
         "variable.other.property"
       ],
       "settings": {
-        "foreground": "#E6C384"
+        "foreground": "#BFC3C8"
       }
     },
     {
@@ -1097,16 +1106,17 @@
   ],
   "semanticHighlighting": true,
   "semanticTokenColors": {
-    "parameter": "#DCD7BA",
-    "variable": "#DCD7BA",
+    "property": "#BFC3C8",
+    "parameter": "#B7C9DD",
+    "variable": "#E6E1C8",
     "arithmetic": "#C0A36E",
     "method": "#7E9CD8",
     "function": "#7E9CD8",
     "operator": "#C0A36E",
-    "parameter.declaration": "#E6C384",
-    "parameter.definition": "#E6C384",
+    "parameter.declaration": "#B7C9DD",
+    "parameter.definition": "#B7C9DD",
     "variable.readonly": "#FFA066",
-    "variable.readonly.local": "#DCD7BA",
+    "variable.readonly.local": "#E6E1C8",
     "variable.readonly.defaultLibrary": "#7FB4CA",
     "macro": "#FFA066",
     "keyword.controlFlow": {
