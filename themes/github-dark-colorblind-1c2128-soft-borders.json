@@ -1,0 +1,25 @@
+{
+  "$schema": "vscode://schemas/color-theme",
+  "name": "GitHub Dark Colorblind (Beta) #1C2128 Soft Borders",
+  "type": "dark",
+  "include": "./github-dark-colorblind-1c2128.json",
+  "colors": {
+    "textBlockQuote.border": "#20252C",
+    "checkbox.border": "#20252C",
+    "dropdown.border": "#20252C",
+    "input.border": "#20252C",
+    "titleBar.border": "#20252C",
+    "activityBar.border": "#20252C",
+    "sideBar.border": "#29313B",
+    "sideBarSectionHeader.border": "#20252C",
+    "notifications.border": "#20252C",
+    "pickerGroup.border": "#20252C",
+    "statusBar.border": "#20252C",
+    "editorGroupHeader.tabsBorder": "#20252C",
+    "editorGroup.border": "#20252C",
+    "tab.border": "#20252C",
+    "tab.unfocusedActiveBorderTop": "#20252C",
+    "panel.border": "#29313B",
+    "panelInput.border": "#20252C"
+  }
+}

@@ -1,6 +1,43 @@
 # Dark 2026 by wangxdmm
 
-由 **wangxdmm** 维护的 VS Code 深色主题，基于 Microsoft 的 **2026 Dark**，提供四个可切换的版本：
+由 **wangxdmm** 维护的 VS Code 扩展，包含五款 One Dark Pro Mint 变体、四款 GitHub Dark Colorblind (Beta) 变体、Vesper Soft White 和四款基于 Microsoft 2026 Dark 的主题。
+
+## One Dark Pro Mint 系列
+
+基于 [One Dark Pro](https://github.com/Binaryify/OneDark-Pro/tree/c2f18e25bd971c25dbbdb15df153d5fefd62b5cf) 3.20.7 的全部五款主题。在颜色主题选择器中输入 `Mint` 即可查看全部版本。
+
+| 主题 | 编辑器背景 | 侧栏背景 |
+| --- | --- | --- |
+| One Dark Pro Mint | `#282C34` | `#21252B` |
+| One Dark Pro Flat Mint | `#282C34` | `#282C34` |
+| One Dark Pro Darker Mint | `#23272E` | `#1E2227` |
+| One Dark Pro Mix Mint | `#282C34` | `#21252B` |
+| One Dark Pro Night Flat Mint | `#16191D` | `#16191D` |
+
+五款主题都将变量、标签、JSON 键名等普通语法高亮的红色 `#E06C75` 和 PHP 起止标记的深红色 `#BE5046` 改为浅薄荷绿 `#86D9BC`。各版本保留上游的界面配色、语义高亮和字体样式，报错、删除和终端仍使用原版红色。Mix 和默认版的背景相同，Mix 还会加粗函数名等内容。
+
+原主题版权归 Binaryify 所有，MIT 许可全文见 LICENSE.onedark-pro。
+
+## GitHub Dark Colorblind (Beta)
+
+基于 [GitHub Theme](https://github.com/primer/github-vscode-theme) 6.6.1，每种背景都提供原版边框和淡边框两种选择。
+
+| 主题 | 背景 | 常规边框 |
+| --- | --- | --- |
+| GitHub Dark Colorblind (Beta) #161B22 | `#161B22` | `#3D444D` |
+| GitHub Dark Colorblind (Beta) #161B22 Soft Borders | `#161B22` | `#1A1F26` |
+| GitHub Dark Colorblind (Beta) #1C2128 | `#1C2128` | `#3D444D` |
+| GitHub Dark Colorblind (Beta) #1C2128 Soft Borders | `#1C2128` | `#20252C` |
+
+Soft Borders 版本用比背景稍亮的蓝灰色分隔线区分编辑区、资源管理器所在的侧栏和终端所在的面板。`#161B22` 背景搭配 `#232B35` 分隔线，`#1C2128` 背景搭配 `#29313B` 分隔线。标签页、输入框等处保留极淡的边框。
+
+四个版本将原版的 `#0D1117` 和 `#010409` 统一替换为各自的背景色，覆盖编辑器、侧栏、标签栏、面板、终端和同色边框。焦点和活动标签的强调色保持不变。语法高亮、语义高亮设置、选区和 Git 状态色均沿用原版。原主题版权归 Primer 所有，MIT 许可全文见 LICENSE.github。
+
+## Vesper Soft White
+
+基于 Rauno Freiberg 的 [Vesper](https://github.com/raunofreiberg/vesper/tree/9043f3849b776949445f0cd4990365959cca35a3)，仅将纯白前景色调暗为 `#DCDCDC`。保留 Vesper 原版的 `#101010` 背景、薄荷绿、橙色、选区和字体样式。原主题版权归 Rauno Freiberg 所有，MIT 许可全文见 LICENSE.vesper。
+
+## Dark 2026 系列
 
 - **Dark 2026 wangxdmm**：保留原版界面配色，将原先使用 `#ff7b72` 的关键字等语法颜色改为原类型色青绿 `#4EC9B0`，类型名改为雾蓝 `#A5B8CC`，并同步类型语义高亮。
 - **Dark 2026 Kanagawa wangxdmm**：基于 2026 Dark 界面，将原版中性深灰背景轻微提亮，采用 Kanagawa 的代码文字、语法高亮、语义高亮、括号层级及活动括号引导线配色，并保留上游粗体、斜体等样式。
@@ -14,13 +51,13 @@ Kanagawa 版本使用 `#161718` 编辑区背景、`#1D1E1F` 侧栏及终端背�
 需要 VS Code 1.150.0 或更高版本。
 
 1. 打开扩展面板，点击右上角菜单，选择 **Install from VSIX...**。
-2. 选择 `wangxdmm-dark-2026-0.0.4.vsix`。
-3. 执行 **Preferences: Color Theme**，选择 **Dark 2026 Kanagawa Deep wangxdmm**，或另外三个主题之一。
+2. 选择 `wangxdmm-dark-2026-0.0.15.vsix`。
+3. 执行 **Preferences: Color Theme**，选择上面列出的任一主题。输入 `Soft Borders` 可以快速找到两个淡边框版本。
 
 也可以在扩展目录执行：
 
 ```sh
-code --install-extension wangxdmm-dark-2026-0.0.4.vsix
+code --install-extension wangxdmm-dark-2026-0.0.15.vsix
 ```
 
 ## 本地打包
@@ -32,9 +69,9 @@ pnpm install --frozen-lockfile
 pnpm run package
 ```
 
-生成的安装包为 `wangxdmm-dark-2026-0.0.4.vsix`。
+生成的安装包为 `wangxdmm-dark-2026-0.0.15.vsix`。
 
-## 来源与定制
+## Dark 2026 系列来源与定制
 
 上游：https://github.com/microsoft/vscode/blob/main/extensions/theme-defaults/themes/2026-dark.json
 

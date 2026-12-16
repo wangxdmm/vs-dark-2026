@@ -1,8 +1,8 @@
 {
   "name": "wangxdmm-dark-2026",
   "displayName": "Dark 2026 by wangxdmm",
-  "description": "VS Code 2026 Dark UI with customized syntax colors and Kanagawa, Soft Dark, and Deep Dark variants, maintained by wangxdmm.",
-  "version": "0.0.4",
+  "description": "VS Code themes by wangxdmm, including Dark 2026, three Kanagawa variants, Vesper Soft White, four GitHub Dark Colorblind variants, and five One Dark Pro Mint variants.",
+  "version": "0.0.5",
   "publisher": "wangxdmm",
   "author": "wangxdmm",
   "icon": "assets/icon.png",
@@ -41,6 +41,66 @@
         "label": "Dark 2026 Kanagawa Deep wangxdmm",
         "uiTheme": "vs-dark",
         "path": "./themes/2026-dark-kanagawa-deep.json"
+      },
+      {
+        "id": "Vesper Soft White",
+        "label": "Vesper Soft White",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vesper-soft-white.json"
+      },
+      {
+        "id": "GitHub Dark Colorblind (Beta) #161B22",
+        "label": "GitHub Dark Colorblind (Beta) #161B22",
+        "uiTheme": "vs-dark",
+        "path": "./themes/github-dark-colorblind-161b22.json"
+      },
+      {
+        "id": "GitHub Dark Colorblind (Beta) #1C2128",
+        "label": "GitHub Dark Colorblind (Beta) #1C2128",
+        "uiTheme": "vs-dark",
+        "path": "./themes/github-dark-colorblind-1c2128.json"
+      },
+      {
+        "id": "GitHub Dark Colorblind (Beta) #161B22 Soft Borders",
+        "label": "GitHub Dark Colorblind (Beta) #161B22 Soft Borders",
+        "uiTheme": "vs-dark",
+        "path": "./themes/github-dark-colorblind-161b22-soft-borders.json"
+      },
+      {
+        "id": "GitHub Dark Colorblind (Beta) #1C2128 Soft Borders",
+        "label": "GitHub Dark Colorblind (Beta) #1C2128 Soft Borders",
+        "uiTheme": "vs-dark",
+        "path": "./themes/github-dark-colorblind-1c2128-soft-borders.json"
+      },
+      {
+        "id": "One Dark Pro Mint",
+        "label": "One Dark Pro Mint",
+        "uiTheme": "vs-dark",
+        "path": "./themes/one-dark-pro-mint.json"
+      },
+      {
+        "id": "One Dark Pro Flat Mint",
+        "label": "One Dark Pro Flat Mint",
+        "uiTheme": "vs-dark",
+        "path": "./themes/one-dark-pro-flat-mint.json"
+      },
+      {
+        "id": "One Dark Pro Darker Mint",
+        "label": "One Dark Pro Darker Mint",
+        "uiTheme": "vs-dark",
+        "path": "./themes/one-dark-pro-darker-mint.json"
+      },
+      {
+        "id": "One Dark Pro Mix Mint",
+        "label": "One Dark Pro Mix Mint",
+        "uiTheme": "vs-dark",
+        "path": "./themes/one-dark-pro-mix-mint.json"
+      },
+      {
+        "id": "One Dark Pro Night Flat Mint",
+        "label": "One Dark Pro Night Flat Mint",
+        "uiTheme": "vs-dark",
+        "path": "./themes/one-dark-pro-night-flat-mint.json"
       }
     ]
   },
