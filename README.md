@@ -8,13 +8,15 @@
 
 | 主题 | 编辑器背景 | 侧栏背景 |
 | --- | --- | --- |
-| One Dark Pro Mint | `#282C34` | `#21252B` |
-| One Dark Pro Flat Mint | `#282C34` | `#282C34` |
-| One Dark Pro Darker Mint | `#23272E` | `#1E2227` |
-| One Dark Pro Mix Mint | `#282C34` | `#21252B` |
-| One Dark Pro Night Flat Mint | `#16191D` | `#16191D` |
+| One Dark Pro Mint | `#23272E` | `#1E2227` |
+| One Dark Pro Flat Mint | `#23272E` | `#23272E` |
+| One Dark Pro Darker Mint | `#20242B` | `#1B1F24` |
+| One Dark Pro Mix Mint | `#23272E` | `#1E2227` |
+| One Dark Pro Night Flat Mint | `#191C20` | `#191C20` |
 
-五款主题都将变量、标签、JSON 键名等普通语法高亮的红色 `#E06C75` 和 PHP 起止标记的深红色 `#BE5046` 改为浅薄荷绿 `#86D9BC`。各版本保留上游的界面配色、语义高亮和字体样式，报错、删除和终端仍使用原版红色。Mix 和默认版的背景相同，Mix 还会加粗函数名等内容。
+默认版、Flat 和 Mix 采用上游 Darker 的编辑器底色。Darker 比上游稍暗，Night Flat 比上游稍亮。每款主题的终端都与编辑器同色。
+
+五款主题都将变量、标签、JSON 键名等普通语法高亮的红色 `#E06C75` 和 PHP 起止标记的深红色 `#BE5046` 改为浅薄荷绿 `#86D9BC`。各版本保留上游的语义高亮和字体样式，报错、删除和终端仍使用原版红色。Mix 和默认版的背景相同，Mix 还会加粗函数名等内容。
 
 原主题版权归 Binaryify 所有，MIT 许可全文见 LICENSE.onedark-pro。
 
@@ -51,13 +53,13 @@ Kanagawa 版本使用 `#161718` 编辑区背景、`#1D1E1F` 侧栏及终端背�
 需要 VS Code 1.150.0 或更高版本。
 
 1. 打开扩展面板，点击右上角菜单，选择 **Install from VSIX...**。
-2. 选择 `wangxdmm-dark-2026-0.0.15.vsix`。
+2. 选择 `wangxdmm-dark-2026-0.0.6.vsix`。
 3. 执行 **Preferences: Color Theme**，选择上面列出的任一主题。输入 `Soft Borders` 可以快速找到两个淡边框版本。
 
 也可以在扩展目录执行：
 
 ```sh
-code --install-extension wangxdmm-dark-2026-0.0.15.vsix
+code --install-extension wangxdmm-dark-2026-0.0.6.vsix
 ```
 
 ## 本地打包
@@ -69,7 +71,7 @@ pnpm install --frozen-lockfile
 pnpm run package
 ```
 
-生成的安装包为 `wangxdmm-dark-2026-0.0.15.vsix`。
+生成的安装包为 `wangxdmm-dark-2026-0.0.6.vsix`。
 
 ## Dark 2026 系列来源与定制
 
